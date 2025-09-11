@@ -1,0 +1,36 @@
+- class_name: 网站
+  class_desc: 值得推荐的网站
+  link_list:
+    - name: Mcbbs
+      link: https://www.mcbbs.net/
+      avatar: https://fxy-tuc.oss-cn-beijing.aliyuncs.com/mc/website/20220108215007.png
+      descr: 我的世界中文论坛
+    - name: McMod
+      link: https://www.mcmod.cn/
+      avatar: https://fxy-tuc.oss-cn-beijing.aliyuncs.com/mc/website/20220108215116.png
+      descr: 我的世界MOD百科
+    - name: 机械动力教程
+      link: https://www.mcmod.cn/class/2021.html
+      avatar: https://fxy-tuc.oss-cn-beijing.aliyuncs.com/mc/website/20220116195533.png
+      descr: 我的世界MOD百科-机械动力教程
+    - name: 吸血鬼教程
+      link: https://www.mcbbs.net/thread-982006-1-1.html
+      avatar: https://fxy-tuc.oss-cn-beijing.aliyuncs.com/mc/website/20220116195513.png
+      descr: 我的世界中文论坛-吸血鬼教程
+    - name: 通用机械教程
+      link: https://www.mcmod.cn/class/187.html
+      avatar: https://fxy-tuc.oss-cn-beijing.aliyuncs.com/mc/website/20220116195644.png
+      descr: 我的世界MOD百科-通用机械教程
+    - name: Villagers And Monsters Mod Legacy教程
+      link: https://www.mcmod.cn/class/4695.html
+      avatar: https://fxy-tuc.oss-cn-beijing.aliyuncs.com/mc/website/20220116195902.png
+      descr: 我的世界MOD百科-Villagers And Monsters Mod Legacy
+    - name: 星辉魔法教程
+      link: https://www.mcmod.cn/class/639.html
+      avatar: https://fxy-tuc.oss-cn-beijing.aliyuncs.com/mc/website/20220116200017.png
+      descr: 我的世界MOD百科-星辉魔法教程
+    - name: 神秘遗迹教程
+      link: https://www.mcmod.cn/class/2239.html
+      avatar: https://fxy-tuc.oss-cn-beijing.aliyuncs.com/mc/website/20220116200200.png
+      descr: 我的世界MOD百科-神秘遗迹教程
+      

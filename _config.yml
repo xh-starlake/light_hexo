@@ -9,7 +9,7 @@ description: ''
 keywords:
 author: Light Rhythm
 language: zh-CN
-timezone: ''
+timezone: 'Asia/Shanghai'
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
@@ -101,6 +101,10 @@ theme: butterfly
 
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment
+#deploy:
+#  type: git
+#  repo: root@39.105.168.193:/var/repo/light_hexo.git
 deploy:
-  type: git
-  repo: root@39.105.168.193:/var/repo/light_hexo.git
+  type: 'git'
+  repository: https://github.com/xh-starlake/xh-starlake.github.io.git
+  branch: main
